@@ -2,7 +2,7 @@
 
 Step-by-step AWS demos from the V Cloud AI channel. Use a test account and delete everything after each demo.
 
-- YouTube: https://www.youtube.com/@v-cloud-ai
+- YouTube: https://www.youtube.com/@vishnu-cloud-ai
 - Website: https://vishnurachapudi.com
 
 | Demo | What it covers |
