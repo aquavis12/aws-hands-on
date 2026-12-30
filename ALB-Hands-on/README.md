@@ -273,6 +273,3 @@ Finished? Delete in this order:
 | No log events | Wait a few minutes and open the website some times. Check the log group in the same Region |
 | Reachability Analyzer shows Not reachable for the ALB | Check `alb-sg` allows 80, the subnet route table has a route to the IGW, and you chose an ALB network interface |
 
-## Hide in the video
-
-Account ID, ALB DNS name, instance IDs, log group name, client IPs in the logs.
